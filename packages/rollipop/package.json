@@ -66,7 +66,7 @@
     "@inquirer/prompts": "8.7.4",
     "@react-native-community/cli-server-api": "20.2.0",
     "@react-native-community/cli-types": "20.2.0",
-    "@react-native/dev-middleware": "0.88.0",
+    "@react-native/dev-middleware": "0.88.1",
     "@rollipop/dashboard": "workspace:*",
     "@rollipop/rolldown": "catalog:rolldown",
     "@swc/core": "1.16.13",
