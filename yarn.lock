@@ -4149,9 +4149,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@expo/ui@npm:~58.0.22":
-  version: 58.0.22
-  resolution: "@expo/ui@npm:58.0.22"
+"@expo/ui@npm:~58.1.0":
+  version: 58.1.0
+  resolution: "@expo/ui@npm:58.1.0"
   dependencies:
     sf-symbols-typescript: "npm:^2.1.0"
   peerDependencies:
@@ -4168,7 +4168,7 @@ __metadata:
       optional: true
     react-native-worklets:
       optional: true
-  checksum: 10c0/c36b9efa053efa00420921ffcfc789c8e6007aeeae3e066a424ec1a087f4fac3555bda06443c430a93796d874afe76e8fb2d5d6dacbd7137aaa5cc68a1051b87
+  checksum: 10c0/61b700eabe9b6539ab612aed50775db1eb200acf71f1d73036e096574f6c70af2510b53e678d25ca24b2a1f95b09af6fd08efe0e8e804628016a334a168c1440
   languageName: node
   linkType: hard
 
@@ -28180,7 +28180,7 @@ __metadata:
   resolution: "rollipop-example-expo-58@workspace:examples/expo-58"
   dependencies:
     "@babel/core": "npm:^7.29.7"
-    "@expo/ui": "npm:~58.0.22"
+    "@expo/ui": "npm:~58.1.0"
     "@react-native/metro-config": "npm:0.88.0"
     "@rollipop/expo": "workspace:*"
     "@types/react": "npm:~19.3.0"
