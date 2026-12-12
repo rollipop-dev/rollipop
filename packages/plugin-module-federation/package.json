@@ -36,7 +36,7 @@
     "build": "vp pack"
   },
   "dependencies": {
-    "@module-federation/runtime": "2.9.2",
+    "@module-federation/runtime": "2.9.7",
     "dedent": "1.7.2",
     "es-toolkit": "catalog:"
   },
