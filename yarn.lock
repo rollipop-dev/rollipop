@@ -10376,33 +10376,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native/jest-preset@npm:0.87.1":
-  version: 0.87.1
-  resolution: "@react-native/jest-preset@npm:0.87.1"
+"@react-native/jest-preset@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/jest-preset@npm:0.89.1"
   dependencies:
+    "@babel/runtime": "npm:^7.25.0"
     "@jest/create-cache-key-function": "npm:^29.7.0"
-    "@react-native/js-polyfills": "npm:0.87.1"
+    "@react-native/js-polyfills": "npm:0.89.1"
     babel-jest: "npm:^29.7.0"
     jest-environment-node: "npm:^29.7.0"
     regenerator-runtime: "npm:^0.13.2"
   peerDependencies:
+    "@babel/core": ^7.25.2
     react: ^19.2.3
-  checksum: 10c0/68d3e8a082b9e37457c58e5f761327fd52517068b217f609a23f001b38de83065dddf2c51d0ab8f55a16dbee0a6a3d2ce862f6ca56d96daeeafb8656179be380
-  languageName: node
-  linkType: hard
-
-"@react-native/jest-preset@npm:0.88.0":
-  version: 0.88.0
-  resolution: "@react-native/jest-preset@npm:0.88.0"
-  dependencies:
-    "@jest/create-cache-key-function": "npm:^29.7.0"
-    "@react-native/js-polyfills": "npm:0.88.0"
-    babel-jest: "npm:^29.7.0"
-    jest-environment-node: "npm:^29.7.0"
-    regenerator-runtime: "npm:^0.13.2"
-  peerDependencies:
-    react: ^19.2.3
-  checksum: 10c0/0a825fd5313df613b3ed45211a0b0c38b555b4fc35e7d6c047d223b8a05a3fbf2afb64859fb4a654fadf6b4118bdbb7a1d4a99ddd1f01e3009b2385315209bac
+    react-native: 0.89.1
+  checksum: 10c0/da54b62d2ebe89c2c0084a1d7cee6bce05beb01ed234a69497b770c4b7573eb578886e1e79f06f4340f6bedb7ce5b581075e7a49ca96245dd1b184b9171e1473
   languageName: node
   linkType: hard
 
@@ -10424,6 +10412,13 @@ __metadata:
   version: 0.88.0
   resolution: "@react-native/js-polyfills@npm:0.88.0"
   checksum: 10c0/33ef63a684f60e2bf6811d7746dbd723885c75b5a7a17e99769e84f963bd3c4e539b82a636cd2492d5f95aa250ea980a3379b19b185f5dfcdaed0c3c72e7b210
+  languageName: node
+  linkType: hard
+
+"@react-native/js-polyfills@npm:0.89.1":
+  version: 0.89.1
+  resolution: "@react-native/js-polyfills@npm:0.89.1"
+  checksum: 10c0/eb31295799cb801a13bc8a835be50124db98ee3cf5e07cbc67ad8d220f97762147b4467b30bd9ed61f2a7c8d5fc75e18bc314a876f8b6718c4d1bc384a9f0c40
   languageName: node
   linkType: hard
 
@@ -13689,7 +13684,7 @@ __metadata:
     "@react-native-community/cli-platform-ios": "npm:20.2.0"
     "@react-native/babel-preset": "npm:0.87.1"
     "@react-native/eslint-config": "npm:0.87.1"
-    "@react-native/jest-preset": "npm:0.87.1"
+    "@react-native/jest-preset": "npm:0.89.1"
     "@react-native/metro-config": "npm:0.87.1"
     "@react-native/new-app-screen": "npm:0.87.1"
     "@react-native/typescript-config": "npm:0.87.1"
@@ -13720,7 +13715,7 @@ __metadata:
     "@react-native-community/cli-platform-ios": "npm:20.2.0"
     "@react-native/babel-preset": "npm:0.88.0"
     "@react-native/eslint-config": "npm:0.88.0"
-    "@react-native/jest-preset": "npm:0.88.0"
+    "@react-native/jest-preset": "npm:0.89.1"
     "@react-native/metro-config": "npm:0.88.0"
     "@react-native/new-app-screen": "npm:0.88.0"
     "@react-native/typescript-config": "npm:0.88.0"
