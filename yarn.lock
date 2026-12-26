@@ -10956,7 +10956,7 @@ __metadata:
     "@types/semver": "npm:7.8.0"
     expo: "npm:58.0.17"
     rollipop: "workspace:*"
-    semver: "npm:7.8.5"
+    semver: "npm:7.8.6"
     source-map: "npm:0.8.0"
     typescript: "catalog:"
     vite: "catalog:vp"
@@ -28271,7 +28271,7 @@ __metadata:
     pretty-format: "npm:30.5.1"
     react-refresh: "npm:0.19.0"
     rolldown-analyzer: "npm:0.3.1"
-    semver: "npm:7.8.5"
+    semver: "npm:7.8.6"
     source-map: "npm:0.8.0"
     strip-ansi: "npm:7.2.0"
     typescript: "catalog:"
@@ -28496,12 +28496,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"semver@npm:7.8.5, semver@npm:^7.7.4, semver@npm:^7.8.5":
-  version: 7.8.5
-  resolution: "semver@npm:7.8.5"
+"semver@npm:7.8.6":
+  version: 7.8.6
+  resolution: "semver@npm:7.8.6"
   bin:
     semver: bin/semver.js
-  checksum: 10c0/b1f3127a5be8125a94f37188b361c212466c292c6910adce3ec106cff5dc211ccaedc4739c11bb70fda59d6fc1f040a9bca289f4e093451521a2372e5231fe0c
+  checksum: 10c0/bf0a4d16eb067e5391323649e46b4a268644d7f8ee88e37c7668d35e861ec145b6e7df576d898007fc0d9a2cedcbc33f71460aa3bbea18eedfa5af58c064d7fe
   languageName: node
   linkType: hard
 
@@ -28520,6 +28520,15 @@ __metadata:
   bin:
     semver: bin/semver.js
   checksum: 10c0/e3d79b609071caa78bcb6ce2ad81c7966a46a7431d9d58b8800cfa9cb6a63699b3899a0e4bcce36167a284578212d9ae6942b6929ba4aa5015c079a67751d42d
+  languageName: node
+  linkType: hard
+
+"semver@npm:^7.7.4, semver@npm:^7.8.5":
+  version: 7.8.5
+  resolution: "semver@npm:7.8.5"
+  bin:
+    semver: bin/semver.js
+  checksum: 10c0/b1f3127a5be8125a94f37188b361c212466c292c6910adce3ec106cff5dc211ccaedc4739c11bb70fda59d6fc1f040a9bca289f4e093451521a2372e5231fe0c
   languageName: node
   linkType: hard
 
